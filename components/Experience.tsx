@@ -3,7 +3,7 @@ import React from 'react';
 const experienceData = [
   {
     company: 'Candexa AI (a Discrimination Watch Company)',
-    role: 'Co-Founder & Product Innovator',
+    role: 'Founder & Product Innovator',
     dates: '02/2025 - Present',
     location: 'California, US',
     flag: '🇺🇸',
@@ -58,7 +58,7 @@ const experienceData = [
   {
     company: 'Shortcastle Technologies',
     role: 'Founding Product Manager',
-    dates: '11/2018 - 12/2021',
+    dates: '01/2018 - 12/2021',
     location: 'Chennai, India',
     flag: '🇮🇳',
     year: '2018',
@@ -67,7 +67,7 @@ const experienceData = [
   {
     company: 'PHED',
     role: 'Product Support | Accounts',
-    dates: '01/2016 - 10/2018',
+    dates: '11/2016 - 12/2017',
     location: 'Lagos, Nigeria',
     flag: '🇳🇬',
     year: '2016',
